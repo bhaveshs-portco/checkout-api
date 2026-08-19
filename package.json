@@ -1,0 +1,16 @@
+{
+  "name": "checkout-api",
+  "version": "1.2.0",
+  "description": "Acme's payment checkout API",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js", "dev": "node --watch src/index.js" },
+  "dependencies": {
+    "express": "^4.19.0",
+    "stripe": "^14.21.0",
+    "pg": "^8.11.0",
+    "redis": "^4.6.0",
+    "@sendgrid/mail": "^8.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "dotenv": "^16.4.0"
+  }
+}
